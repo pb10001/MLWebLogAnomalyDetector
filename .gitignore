@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated logs and exports
+*.log
+*.labels.csv
+data/*
+!data/.gitkeep
+
+# Local development notes
+CONTEXT.md
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
